@@ -1,0 +1,149 @@
+<h2>登录界面设计</h2>
+<p class="subtitle">冰蓝色全息投影风格 · 选择登录页面布局</p>
+
+<div class="cards">
+  <div class="card" data-choice="centered" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup" style="background: #050508; padding: 20px; min-height: 220px; position: relative; display: flex; align-items: center; justify-content: center;">
+        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(ellipse at center, rgba(100,180,255,0.1) 0%, transparent 70%);"></div>
+        <div style="position: absolute; top: 20px; left: 0; right: 0; text-align: center;">
+          <div style="color: #64b4ff; font-size: 16px; font-weight: bold; letter-spacing: 2px;">◈ NovelMate</div>
+          <div style="color: rgba(100,180,255,0.5); font-size: 10px; margin-top: 5px;">AI驱动的小说创作助手</div>
+        </div>
+        <!-- 居中登录框 -->
+        <div style="width: 280px; background: rgba(100,180,255,0.08); border: 1px solid rgba(100,180,255,0.35); padding: 25px; border-radius: 10px; position: relative;">
+          <div style="position: absolute; top: -8px; left: 50%; transform: translateX(-50%); background: rgba(100,180,255,0.2); padding: 4px 15px; border-radius: 4px; color: #64b4ff; font-size: 9px;">身份验证</div>
+          <div style="margin-bottom: 20px;">
+            <div style="color: rgba(100,180,255,0.6); font-size: 10px; margin-bottom: 6px;">用户名</div>
+            <div style="background: rgba(100,180,255,0.1); border: 1px solid rgba(100,180,255,0.3); padding: 10px; border-radius: 4px;">
+              <div style="color: rgba(100,180,255,0.4); font-size: 11px;">请输入用户名...</div>
+            </div>
+          </div>
+          <div style="margin-bottom: 20px;">
+            <div style="color: rgba(100,180,255,0.6); font-size: 10px; margin-bottom: 6px;">密码</div>
+            <div style="background: rgba(100,180,255,0.1); border: 1px solid rgba(100,180,255,0.3); padding: 10px; border-radius: 4px;">
+              <div style="color: rgba(100,180,255,0.4); font-size: 11px;">••••••••</div>
+            </div>
+          </div>
+          <div style="display: flex; gap: 10px; margin-top: 25px;">
+            <div style="flex: 1; padding: 12px; background: rgba(100,180,255,0.2); border: 1px solid rgba(100,180,255,0.5); border-radius: 6px; text-align: center; color: #64b4ff; font-size: 11px;">登录系统</div>
+            <div style="padding: 12px 20px; border: 1px solid rgba(100,180,255,0.3); border-radius: 6px; text-align: center; color: rgba(100,180,255,0.6); font-size: 11px;">注册</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>方案A: 居中登录框</h3>
+      <p>经典居中布局，简洁大气，视觉聚焦</p>
+      <div class="pros-cons">
+        <div class="pros"><h4>优点</h4><ul><li>视觉聚焦</li><li>简洁直观</li><li>经典设计</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" data-choice="split" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup" style="background: #050508; padding: 15px; min-height: 220px; display: flex;">
+        <!-- 左侧品牌展示 -->
+        <div style="flex: 1; background: rgba(100,180,255,0.05); border-right: 1px solid rgba(100,180,255,0.2); padding: 30px 20px; position: relative;">
+          <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(ellipse at bottom left, rgba(100,180,255,0.15) 0%, transparent 60%);"></div>
+          <div style="position: relative;">
+            <div style="color: #64b4ff; font-size: 22px; font-weight: bold; margin-bottom: 10px;">◈ NovelMate</div>
+            <div style="color: rgba(100,180,255,0.7); font-size: 12px; margin-bottom: 30px;">AI驱动的小说创作助手</div>
+            <div style="margin-top: 20px;">
+              <div style="color: rgba(100,180,255,0.6); font-size: 11px; margin-bottom: 8px;">▂▃▅▆█ 功能特性 █▆▅▃▂</div>
+              <div style="display: flex; flex-direction: column; gap: 6px; margin-top: 10px;">
+                <div style="color: #64b4ff; font-size: 10px;">✦ AI智能续写与扩写</div>
+                <div style="color: #64b4ff; font-size: 10px;">✦ 角色关系图谱分析</div>
+                <div style="color: #64b4ff; font-size: 10px;">✦ 市场趋势洞察</div>
+                <div style="color: #64b4ff; font-size: 10px;">✦ 写作知识中心</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- 右侧登录表单 -->
+        <div style="flex: 1; padding: 30px 25px; display: flex; align-items: center; justify-content: center;">
+          <div style="width: 200px;">
+            <div style="color: #64b4ff; font-size: 14px; margin-bottom: 20px; letter-spacing: 1px;">▸ 用户登录</div>
+            <div style="margin-bottom: 15px;">
+              <div style="background: rgba(100,180,255,0.1); border: 1px solid rgba(100,180,255,0.3); padding: 10px; border-radius: 4px;">
+                <div style="color: rgba(100,180,255,0.4); font-size: 10px;">用户名</div>
+              </div>
+            </div>
+            <div style="margin-bottom: 15px;">
+              <div style="background: rgba(100,180,255,0.1); border: 1px solid rgba(100,180,255,0.3); padding: 10px; border-radius: 4px;">
+                <div style="color: rgba(100,180,255,0.4); font-size: 10px;">密码</div>
+              </div>
+            </div>
+            <div style="display: flex; gap: 8px; margin-top: 20px;">
+              <div style="flex: 1; padding: 10px; background: rgba(100,180,255,0.2); border: 1px solid rgba(100,180,255,0.5); border-radius: 4px; text-align: center; color: #64b4ff; font-size: 10px;">登录</div>
+              <div style="padding: 10px 15px; border: 1px solid rgba(100,180,255,0.3); border-radius: 4px; text-align: center; color: rgba(100,180,255,0.6); font-size: 10px;">注册</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>方案B: 左右分屏布局</h3>
+      <p>左侧品牌展示+功能介绍，右侧登录表单</p>
+      <div class="pros-cons">
+        <div class="pros"><h4>优点</h4><ul><li>展示产品特性</li><li>视觉丰富</li><li>专业感强</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" data-choice="card-float" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup" style="background: #050508; padding: 20px; min-height: 220px; position: relative;">
+        <!-- 背景装饰 -->
+        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(ellipse at 20% 30%, rgba(100,180,255,0.12) 0%, transparent 50%), radial-gradient(ellipse at 80% 70%, rgba(100,180,255,0.08) 0%, transparent 40%);"></div>
+        <!-- 背景网格线 -->
+        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; opacity: 0.1;">
+          <div style="position: absolute; top: 10%; left: 0; right: 0; height: 1px; background: rgba(100,180,255,0.3);"></div>
+          <div style="position: absolute; top: 30%; left: 0; right: 0; height: 1px; background: rgba(100,180,255,0.3);"></div>
+          <div style="position: absolute; top: 50%; left: 0; right: 0; height: 1px; background: rgba(100,180,255,0.3);"></div>
+          <div style="position: absolute; left: 20%; top: 0; bottom: 0; width: 1px; background: rgba(100,180,255,0.3);"></div>
+          <div style="position: absolute; left: 80%; top: 0; bottom: 0; width: 1px; background: rgba(100,180,255,0.3);"></div>
+        </div>
+        <!-- 悬浮登录卡片 -->
+        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 300px; background: rgba(10,10,15,0.9); border: 1px solid rgba(100,180,255,0.4); padding: 30px; border-radius: 12px; box-shadow: 0 0 30px rgba(100,180,255,0.15);">
+          <div style="text-align: center; margin-bottom: 25px;">
+            <div style="color: #64b4ff; font-size: 20px; font-weight: bold; margin-bottom: 5px;">◈ NovelMate</div>
+            <div style="color: rgba(100,180,255,0.5); font-size: 10px;">AI创作平台 · 身份验证</div>
+          </div>
+          <div style="margin-bottom: 18px;">
+            <div style="color: rgba(100,180,255,0.6); font-size: 10px; margin-bottom: 8px;">▸ 用户名</div>
+            <div style="background: rgba(100,180,255,0.08); border: 1px solid rgba(100,180,255,0.25); padding: 12px; border-radius: 6px;">
+              <div style="color: rgba(100,180,255,0.35); font-size: 11px;">输入用户名</div>
+            </div>
+          </div>
+          <div style="margin-bottom: 18px;">
+            <div style="color: rgba(100,180,255,0.6); font-size: 10px; margin-bottom: 8px;">▸ 密码</div>
+            <div style="background: rgba(100,180,255,0.08); border: 1px solid rgba(100,180,255,0.25); padding: 12px; border-radius: 6px;">
+              <div style="color: rgba(100,180,255,0.35); font-size: 11px;">••••••••</div>
+            </div>
+          </div>
+          <div style="display: flex; gap: 10px; margin-top: 25px;">
+            <div style="flex: 1; padding: 14px; background: rgba(100,180,255,0.2); border: 1px solid rgba(100,180,255,0.5); border-radius: 6px; text-align: center; color: #64b4ff; font-size: 12px; cursor: pointer;">◈ 进入系统</div>
+          </div>
+          <div style="text-align: center; margin-top: 15px;">
+            <div style="color: rgba(100,180,255,0.5); font-size: 10px;">没有账号？ <span style="color: #64b4ff;">创建新账户</span></div>
+          </div>
+        </div>
+        <!-- 底部装饰 -->
+        <div style="position: absolute; bottom: 15px; left: 0; right: 0; text-align: center;">
+          <div style="color: rgba(100,180,255,0.3); font-size: 9px;">⟳ Neural Network Authentication System v2.0 ⟳</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>方案C: 悬浮卡片布局</h3>
+      <p>背景网格+光效装饰，卡片悬浮居中，科幻感最强</p>
+      <div class="pros-cons">
+        <div class="pros"><h4>优点</h4><ul><li>科幻感最强</li><li>背景装饰丰富</li><li>沉浸感好</li></ul></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<p style="margin-top: 20px; color: #666; font-size: 14px;">点击选择登录界面布局</p>

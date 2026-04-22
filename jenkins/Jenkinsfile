@@ -1,0 +1,70 @@
+pipeline {
+    agent any
+
+    environment {
+        DOCKER_REGISTRY = 'registry.example.com'
+        DOCKER_CREDENTIALS = 'docker-registry-credentials'
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+
+        stage('Build Backend') {
+            steps {
+                sh 'chmod +x scripts/build-backend.sh && BUILD_NUMBER=${BUILD_NUMBER} bash scripts/build-backend.sh'
+            }
+        }
+
+        stage('Build Frontend') {
+            steps {
+                sh 'chmod +x scripts/build-frontend.sh && BUILD_NUMBER=${BUILD_NUMBER} bash scripts/build-frontend.sh'
+            }
+        }
+
+        stage('Push Images') {
+            when { branch 'main' }
+            steps {
+                withCredentials([usernamePassword(credentialsId: env.DOCKER_CREDENTIALS,
+                        usernameVariable: 'DOCKER_USER', passwordVariable: 'DOCKER_PASS')]) {
+                    sh '''
+                        echo $DOCKER_PASS | docker login -u $DOCKER_USER --password-stdin $DOCKER_REGISTRY
+                        docker push $DOCKER_REGISTRY/novelmate-backend:${BUILD_NUMBER}
+                        docker push $DOCKER_REGISTRY/novelmate-backend:latest
+                        docker push $DOCKER_REGISTRY/novelmate-frontend:${BUILD_NUMBER}
+                        docker push $DOCKER_REGISTRY/novelmate-frontend:latest
+                    '''
+                }
+            }
+        }
+
+        stage('Deploy') {
+            when { branch 'main' }
+            steps {
+                sh 'docker-compose -f docker-compose.prod.yml pull && docker-compose -f docker-compose.prod.yml up -d'
+            }
+        }
+
+        stage('Health Check') {
+            when { branch 'main' }
+            steps {
+                sh 'sleep 30 && curl -f http://localhost:8000/health && curl -f http://localhost/'
+            }
+        }
+    }
+
+    post {
+        always {
+            cleanWs()
+        }
+        success {
+            echo 'Build and deployment successful!'
+        }
+        failure {
+            echo 'Build or deployment failed!'
+        }
+    }
+}

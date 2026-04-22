@@ -1,0 +1,108 @@
+<h2>工作台界面风格选择</h2>
+<p class="subtitle">请选择你喜欢的科幻/AI风格方向</p>
+
+<div class="cards">
+  <div class="card" data-choice="cyberpunk" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup" style="background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 100%); padding: 20px; min-height: 200px;">
+        <div class="mock-header" style="display: flex; justify-content: space-between; padding: 10px; background: rgba(0,255,255,0.1); border: 1px solid #00ffff; margin-bottom: 15px;">
+          <span style="color: #00ffff; font-weight: bold;">⚡ NovelMate</span>
+          <span style="color: #00ffff;">AI创作引擎 v2.0</span>
+        </div>
+        <div style="display: flex; gap: 10px;">
+          <div style="width: 60px; background: rgba(255,0,128,0.2); border-left: 2px solid #ff0080; padding: 8px;">
+            <div style="color: #ff0080; font-size: 10px;">📚</div>
+            <div style="color: #ff0080; font-size: 10px;">小说</div>
+          </div>
+          <div style="flex: 1; background: rgba(0,255,255,0.05); border: 1px solid rgba(0,255,255,0.3); padding: 15px;">
+            <div style="color: #00ffff; font-size: 12px; margin-bottom: 8px;">▓▓▓▓▓▓▓▓ 工作台 ▓▓▓▓▓▓▓▓</div>
+            <div style="color: #888; font-size: 10px;">[神经网络已连接...]</div>
+          </div>
+        </div>
+        <div style="margin-top: 10px; padding: 8px; background: rgba(0,255,255,0.1); border: 1px dashed #00ffff;">
+          <span style="color: #00ffff; font-size: 10px;">◈ AI助手状态: ONLINE ◈</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>赛博朋克风格</h3>
+      <p>霓虹色彩、暗黑背景、科技感边框、故障艺术元素</p>
+      <div class="pros-cons">
+        <div class="pros"><h4>特点</h4><ul><li>深色主题护眼</li><li>强烈视觉冲击</li><li>年轻化审美</li></ul></div>
+        <div class="cons"><h4>注意</h4><ul><li>色彩对比强</li><li>可能过于炫酷</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" data-choice="futuristic" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup" style="background: linear-gradient(180deg, #0f0f23 0%, #1e1e3f 100%); padding: 20px; min-height: 200px;">
+        <div class="mock-header" style="display: flex; justify-content: space-between; padding: 15px; background: rgba(100,200,255,0.1); border-radius: 8px; margin-bottom: 15px;">
+          <span style="color: #64c8ff; font-weight: bold;">🤖 NovelMate</span>
+          <span style="color: #64c8ff; opacity: 0.7;">智能创作平台</span>
+        </div>
+        <div style="display: flex; gap: 15px;">
+          <div style="width: 80px; background: rgba(100,200,255,0.15); border-radius: 8px; padding: 12px; text-align: center;">
+            <div style="color: #64c8ff; font-size: 20px; margin-bottom: 5px;">📖</div>
+            <div style="color: #64c8ff; font-size: 11px;">我的小说</div>
+            <div style="color: #4a9fff; font-size: 9px; margin-top: 5px;">3 项目</div>
+          </div>
+          <div style="flex: 1; background: rgba(30,30,60,0.8); border-radius: 12px; padding: 15px;">
+            <div style="color: #64c8ff; font-size: 14px; margin-bottom: 10px;">创作工作台</div>
+            <div style="display: flex; gap: 8px;">
+              <div style="background: rgba(100,200,255,0.2); padding: 8px 12px; border-radius: 6px; color: #64c8ff; font-size: 10px;">章节</div>
+              <div style="background: rgba(100,200,255,0.2); padding: 8px 12px; border-radius: 6px; color: #64c8ff; font-size: 10px;">大纲</div>
+              <div style="background: rgba(100,200,255,0.2); padding: 8px 12px; border-radius: 6px; color: #64c8ff; font-size: 10px;">角色</div>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top: 15px; padding: 10px; background: rgba(100,200,255,0.08); border-radius: 8px; text-align: center;">
+          <span style="color: #64c8ff; font-size: 11px;">✨ AI智能助手已就绪</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>未来科技风格</h3>
+      <p>柔和蓝光、圆润边角、渐变背景、简洁现代</p>
+      <div class="pros-cons">
+        <div class="pros"><h4>特点</h4><ul><li>专业感强</li><li>视觉舒适</li><li>现代简约</li></ul></div>
+        <div class="cons"><h4>注意</h4><ul><li>相对保守</li><li>科技感温和</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" data-choice="holographic" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup" style="background: #0a0a0f; padding: 20px; min-height: 200px; position: relative;">
+        <div style="position: absolute; top: 0; left: 0; right: 0; height: 100%; background: radial-gradient(ellipse at top, rgba(0,200,150,0.15) 0%, transparent 60%);"></div>
+        <div class="mock-header" style="display: flex; justify-content: space-between; padding: 12px; background: rgba(0,200,150,0.1); border: 1px solid rgba(0,200,150,0.4); margin-bottom: 15px; position: relative;">
+          <span style="color: #00c896; font-weight: bold;">◈ NovelMate</span>
+          <span style="color: rgba(0,200,150,0.7);">全息创作系统</span>
+        </div>
+        <div style="display: flex; gap: 12px; position: relative;">
+          <div style="width: 70px; background: rgba(0,200,150,0.08); border: 1px solid rgba(0,200,150,0.3); padding: 10px; text-align: center;">
+            <div style="color: #00c896; font-size: 18px;">📗</div>
+            <div style="color: #00c896; font-size: 10px; margin-top: 4px;">小说库</div>
+          </div>
+          <div style="flex: 1; background: rgba(0,200,150,0.05); border: 1px solid rgba(0,200,150,0.2); padding: 15px;">
+            <div style="color: #00c896; font-size: 13px; margin-bottom: 10px; letter-spacing: 2px;">CREATION DESK</div>
+            <div style="color: rgba(0,200,150,0.6); font-size: 10px;">▂▃▅▆█ 量子灵感引擎 █▆▅▃▂</div>
+          </div>
+        </div>
+        <div style="margin-top: 12px; padding: 8px; border: 1px dashed rgba(0,200,150,0.4); text-align: center; position: relative;">
+          <span style="color: #00c896; font-size: 10px;">⟳ AI神经网络 · 实时协作模式 ⟳</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>全息投影风格</h3>
+      <p>青绿色光效、透明感、发光边框、科幻电影感</p>
+      <div class="pros-cons">
+        <div class="pros"><h4>特点</h4><ul><li>独特视觉</li><li>科幻感强</li><li>清新配色</li></ul></div>
+        <div class="cons"><h4>注意</h4><ul><li>青绿色调</li><li>需配合动画</li></ul></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<p style="margin-top: 20px; color: #666; font-size: 14px;">点击选择你喜欢的风格，或告诉我你的具体想法</p>

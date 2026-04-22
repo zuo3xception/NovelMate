@@ -1,0 +1,42 @@
+spring:
+  application:
+    name: NovelMate
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+  banner:
+    charset: UTF-8
+
+server:
+  port: 8000
+
+info:
+  app:
+    name: NovelMate
+    version: 1.0.0
+    description: AI 驱动的小说创作全流程助手
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+
+# 日志配置
+logging:
+  level:
+    root: INFO
+    com.myagent.novelmate: DEBUG
+    org.springframework.web: INFO
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+  file:
+    path: logs
+    name: logs/novelmate.log
+    max-size: 10MB
+    max-history: 30
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] [%X{sessionId}] %-5level %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] [%X{sessionId}] %-5level %logger{36} - %msg%n"

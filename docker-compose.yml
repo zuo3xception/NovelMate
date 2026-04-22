@@ -1,0 +1,66 @@
+version: '3.8'
+
+services:
+  frontend:
+    build:
+      context: ./novelmate-frontend
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - novelmate-network
+
+  backend:
+    build:
+      context: ./novelmate-backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mysql
+      - redis
+    environment:
+      - SPRING_PROFILES_ACTIVE=dev
+      - MYSQL_HOST=mysql
+      - MYSQL_PORT=3306
+      - MYSQL_DATABASE=novelmate
+      - MYSQL_USER=novelmate
+      - MYSQL_PASSWORD=novelmate
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - JWT_SECRET=${JWT_SECRET:-dev-secret-key-change-in-production-minimum-32-chars}
+    networks:
+      - novelmate-network
+
+  mysql:
+    image: mysql:8.0
+    ports:
+      - "3306:3306"
+    environment:
+      - MYSQL_ROOT_PASSWORD=root_password
+      - MYSQL_DATABASE=novelmate
+      - MYSQL_USER=novelmate
+      - MYSQL_PASSWORD=novelmate
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - novelmate-network
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - novelmate-network
+
+networks:
+  novelmate-network:
+    driver: bridge
+
+volumes:
+  mysql_data:
+  redis_data:

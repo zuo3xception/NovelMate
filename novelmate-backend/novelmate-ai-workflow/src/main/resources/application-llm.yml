@@ -1,0 +1,34 @@
+# LLM 配置
+# 选择提供商: mock, openai, claude, deepseek, tongyi
+llm:
+  provider: mock
+  router:
+    enable-fallback: true
+    max-retries: 2
+
+  # OpenAI 配置
+  openai:
+    api-key: ${OPENAI_API_KEY:}
+    model: gpt-4o
+    temperature: 0.7
+    max-tokens: 4096
+
+  # Claude 配置
+  claude:
+    api-key: ${ANTHROPIC_API_KEY:}
+    model: claude-3-5-sonnet-20241022
+    max-tokens: 4096
+
+  # DeepSeek 配置
+  deepseek:
+    api-key: ${DEEPSEEK_API_KEY:}
+    model: deepseek-chat
+    temperature: 0.7
+    max-tokens: 4096
+
+  # 通义千问配置
+  tongyi:
+    api-key: ${DASHSCOPE_API_KEY:}
+    model: qwen-plus
+    temperature: 0.7
+    max-tokens: 4096

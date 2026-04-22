@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn package:*)",
+      "Bash(export JAVA_HOME=\"D:/jdk17\")",
+      "Bash(mvn compile:*)"
+    ]
+  }
+}
